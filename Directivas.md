@@ -9,7 +9,8 @@ Agregar un else a la directiva ngIf esto lo hacemos a través de un identificado
 <ng-template #sinPersona>No se ha agregado ninguna persona</ng-template>
 
 # DIRECTIVA NGFOR
-
+Nos permitira iterar sobre un arreglo y mostrar sus elementos si asi lo deseamos 
+Mirar ejemplo en la app de listado de Personas, componente de app
 
 
  
